@@ -1,0 +1,5 @@
+# الدرس 4: تأمين SSH (بعد ما تتأكد إن دخول المفتاح شغال)
+# الملف على السيرفر: /etc/ssh/sshd_config
+PasswordAuthentication no
+PermitRootLogin no
+# بعدها: sudo systemctl restart ssh

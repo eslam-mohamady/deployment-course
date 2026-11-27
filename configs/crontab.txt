@@ -1,0 +1,3 @@
+# الدرس 11: سطر cron واحد للـ scheduler
+# افتح: crontab -e ثم ضيف السطر ده:
+* * * * * cd /var/www/myapp && php artisan schedule:run >> /dev/null 2>&1

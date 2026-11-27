@@ -1,0 +1,5 @@
+# الدرس 10: سجلات DNS عند الشركة اللي اشتريت منها الدومين
+# Type  Name  Value
+A       @     SERVER_IP
+A       www   SERVER_IP
+# اتأكد: dig +short myapp.example.com A
